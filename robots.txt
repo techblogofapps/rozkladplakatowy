@@ -2,8 +2,7 @@ User-agent: *
 Allow: /
 
 # Zablokowanie indeksowania ewentualnych ścieżek deweloperskich lub technicznych (opcjonalnie)
-Disallow: /cdn-cgi/
-Disallow: /*?*
+
 
 # Wskazanie lokalizacji mapy strony (Sitemap)
 Sitemap: https://rozkladplakatowy.netlify.app/sitemap.xml
